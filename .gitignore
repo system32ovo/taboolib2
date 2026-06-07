@@ -1,0 +1,10 @@
+.gradle
+.idea
+build
+bin
+.settings
+.classpath
+.project
+doc
+.claude/
+nul
